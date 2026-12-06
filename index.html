@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Maryam Farid | AI/ML and Data Analytics</title>
   <meta name="description" content="Portfolio of Maryam Farid, Computer Systems Engineering student working in machine learning, generative AI and data analytics.">
-  <meta name="theme-color" content="#f2f4f8">
+  <meta name="theme-color" content="#0b1022">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -51,12 +51,12 @@
           <div class="fact"><b>3.91</b><span>CGPA, BSc Computer Systems Engineering</span></div>
           <div class="fact"><b>4</b><span>industry roles and trainings in AI, ML and data</span></div>
           <div class="fact"><b>6</b><span>certifications and courses in AI, data and cloud</span></div>
-          <div class="fact"><b>RAG</b><span>full-stack AI study app, React and FastAPI</span></div>
+          <div class="fact"><b>2</b><span>AI projects with public code on GitHub</span></div>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section band">
       <div class="wrap">
         <h2>What I work on</h2>
         <div class="grid-3" style="margin-top:28px">
@@ -76,17 +76,25 @@
       </div>
     </section>
 
-    <section class="section" style="padding-top:0">
+    <section class="section">
       <div class="wrap">
-        <h2>Featured project</h2>
-        <div style="margin-top:28px">
+        <h2>Featured projects</h2>
+        <div class="grid-2" style="margin-top:28px">
         <article class="card project featured" data-cats="genai nlp">
-          <h3><a href="https://github.com/MaryamFareed684/researchpilot" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">ResearchPilot: Ask Research Papers, Get Answers You Can Verify</a></h3>
+          <h3><a href="https://github.com/MaryamFareed684/researchpilot" target="_blank" rel="noopener">ResearchPilot: Ask Research Papers, Get Answers You Can Verify</a></h3>
           <p class="muted">A RAG assistant that answers questions about research papers with page-level citations, and says "not enough evidence" when the papers don't contain the answer.</p>
           <ul class="points"><li>Upload PDFs and ask about one paper or several. Every answer cites the exact pages it came from, and the code checks each citation instead of trusting the AI.</li><li>Hybrid search (BM25 keyword search plus vector search, merged with Reciprocal Rank Fusion), then a reranker keeps the best five passages.</li><li>Tested on a 32-question set: finding the right page went from 64% to 96%, correct answers from 88% to 100%, and 7 of 7 unanswerable questions were correctly refused. 40+ automated tests.</li></ul>
           <ul class="tags"><li>Python</li><li>FastAPI</li><li>React</li><li>Qdrant</li><li>SQLite</li><li>BM25</li><li>Reranking</li><li>ONNX</li><li>Groq</li><li>Pytest</li></ul>
-          <div class="links"><a href="https://github.com/MaryamFareed684/researchpilot" target="_blank" rel="noopener">View code on GitHub</a></div>
-          <p class="muted" style="font-size:.88rem;margin:14px 0 0">Runs locally. Setup takes a few commands, listed in the README.</p>
+          <div class="links"><a href="https://github.com/MaryamFareed684/researchpilot" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>View code on GitHub</a></div>
+          <p class="note">Runs locally. Setup takes a few commands, listed in the README.</p>
+        </article>
+        <article class="card project featured">
+          <h3><a href="https://github.com/MaryamFareed684/fyp-defense-panel" target="_blank" rel="noopener">FYP Defense Panel: Practice Your Defense with Three AI Examiners</a></h3>
+          <p class="muted">A multi-agent AI app that simulates a final year project proposal defense. Three AI examiners ask the questions, an evaluator scores every answer, and a moderator decides what to ask next. Built solo.</p>
+          <ul class="points"><li>Three examiner personas (strict, friendly and technical), each with its own focus topics and temperature.</li><li>An evaluator scores each answer from 1 to 10 on clarity, technical depth, justification and confidence. It returns structured JSON, with validation, one retry and a safe fallback.</li><li>A rule-based moderator asks a follow-up when an answer is weak, or moves on to a new topic. Easy, normal and brutal difficulty modes.</li><li>A final readiness report with charts, examiner feedback, strengths, weak areas and questions to prepare, downloadable as Markdown. Python computes every number; the model only writes the feedback text.</li></ul>
+          <ul class="tags"><li>Python</li><li>Streamlit</li><li>Groq API</li><li>GPT-OSS 120B</li><li>Multi-agent</li><li>Structured output</li><li>pandas</li><li>Pytest</li></ul>
+          <div class="links"><a href="https://github.com/MaryamFareed684/fyp-defense-panel" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>View code on GitHub</a></div>
+          <p class="note">Runs locally. Setup steps are in the README.</p>
         </article>
         </div>
         <div class="btn-row"><a class="btn btn-ghost" href="projects.html">All projects</a></div>
@@ -99,7 +107,7 @@
         <p>I'm open to new opportunities in machine learning, generative AI and data analytics. Send me a message or grab my resume.</p>
         <div class="btn-row">
           <a class="btn btn-primary" href="contact.html">Get in touch</a>
-          <a class="btn btn-ghost" style="color:#fff;border-color:#fff" href="assets/Maryam_Farid_Resume.pdf">Download resume</a>
+          <a class="btn btn-ghost" href="assets/Maryam_Farid_Resume.pdf">Download resume</a>
         </div>
       </div>
     </div>
