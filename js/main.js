@@ -50,10 +50,10 @@
   var ctx = canvas.getContext('2d');
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var clusters = [
-    { name: 'documents', color: '#2d3cf5', x: 0.27, y: 0.30 },
-    { name: 'images',    color: '#0f9d6a', x: 0.74, y: 0.28 },
-    { name: 'text',      color: '#e0457b', x: 0.30, y: 0.72 },
-    { name: 'tables',    color: '#e09a14', x: 0.72, y: 0.74 }
+    { name: 'documents', color: '#7f8fff', x: 0.27, y: 0.30 },
+    { name: 'images',    color: '#4fe0a8', x: 0.74, y: 0.28 },
+    { name: 'text',      color: '#ff7aa8', x: 0.30, y: 0.72 },
+    { name: 'tables',    color: '#ffc15e', x: 0.72, y: 0.74 }
   ];
   var pts = [], w = 0, h = 0, dpr = 1, mouse = null, raf;
 
